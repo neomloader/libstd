@@ -1,6 +1,6 @@
 {
   "version": "1.0.2",
-  "updated_at": "2026-11-26T00:45:10.633275+00:00",
+  "updated_at": "2026-12-02T04:08:16.328347+00:00",
   "total_files": 124,
   "files": {
     "LIP.lua": {
@@ -108,8 +108,8 @@
       "size": 14501
     },
     "scriptmgr.lua": {
-      "sha256": "2c4c5c9c28124d9440a23e747d091cb5459a5942df0f23a237653dc7326d109b",
-      "size": 77716
+      "sha256": "888da680e713ffd8dfc251d961b8bddac5e3fa396a9e0b0ebe77aca79658aaf0",
+      "size": 79509
     },
     "sha256.lua": {
       "sha256": "270c05c899638d9f8e8ce149f6e5201b25c8ea62756dce9ffdabcff094a19bc5",
@@ -143,58 +143,6 @@
       "sha256": "3b16fb863280515d60d38f2baec6238d8731688ec116e115ceabf9d53ebd4fcb",
       "size": 3167
     },
-    "mimgui/cimgui.lua": {
-      "sha256": "09eb677563c72cace6ab56bab4df287120963d2ec4c9db1899bdfe1118c4b46f",
-      "size": 483321
-    },
-    "mimgui/compat_imgui.lua": {
-      "sha256": "e493b4d95ef57e9c64fbc1e3f9bf5662dddd153dea24a0aa5692249d17310e56",
-      "size": 2017
-    },
-    "mimgui/enums.lua": {
-      "sha256": "2b8178301bf54d660e80967c9c859f8e5e6f302ab51a47a783f3d6728a19b2e4",
-      "size": 33424
-    },
-    "mimgui/init.lua": {
-      "sha256": "69ea267800d29a4ddae949a630042d96a752015fe734f7acf478d4550449f124",
-      "size": 116418
-    },
-    "mimgui/trebucbd.ttf": {
-      "sha256": "dfcc306777a594d2815368547dd897e2ac82aff8073e55d9e682569939e49b81",
-      "size": 244124
-    },
-    "cjson/util.lua": {
-      "sha256": "292ab54496c9605cb30adbfa16e811272c71e5f1efa950a725c6d49b30ee1e35",
-      "size": 6101
-    },
-    "copas/ftp.lua": {
-      "sha256": "910b5c69e92752ef546e2db158c675d263fcf932450182feb946f860ff405572",
-      "size": 1851
-    },
-    "copas/http.lua": {
-      "sha256": "e069e911f6a99e8382c2b706989b3d065a63dd29c84579418633636a57645a92",
-      "size": 11300
-    },
-    "copas/lock.lua": {
-      "sha256": "1df8d2dbb828c3fa7ff33844ffbbe3e7b70da3d69d325329df0f916592dfe8ba",
-      "size": 3101
-    },
-    "copas/queue.lua": {
-      "sha256": "c4612aea31cc67849397bb6dbc063192497aac2a8afd846df0e45bcffb3f589d",
-      "size": 2773
-    },
-    "copas/semaphore.lua": {
-      "sha256": "dba694172499238f1a777ca5cbb119deb111a64e78d0a7ed8d2f6092e18b16f0",
-      "size": 3296
-    },
-    "copas/smtp.lua": {
-      "sha256": "95b330dfc163f892541563727a962c398dbce3ddffc3d4d07e8a945252175086",
-      "size": 615
-    },
-    "copas/timer.lua": {
-      "sha256": "5dd4b6e57f976b16945a8844155919b0e29ff1b48bb0cb2e5f17aaeac451140e",
-      "size": 2339
-    },
     "MoonMonet/init.lua": {
       "sha256": "b0756dc820ef603cf7a86b7ca34e5278b7ce50d0c883856bfaec1379bc4f62ee",
       "size": 1173
@@ -202,130 +150,6 @@
     "MoonMonet/libmoonmonet.so": {
       "sha256": "3ef2bcc6627b0caff46ce4177aebc3a0367c36d65004c95ea56244acc7d97984",
       "size": 505624
-    },
-    "samp/events.lua": {
-      "sha256": "52d602d59d4da63f2e24f876cfa88af2ba409ecf284aead4b59f70f86793afe8",
-      "size": 25793
-    },
-    "samp/raknet.lua": {
-      "sha256": "4eb4db11bb7050f2e6bc83e8553e27e17b5a46959bfdfa580f9a80ef41f4ed58",
-      "size": 11714
-    },
-    "samp/synchronization.lua": {
-      "sha256": "b6cf3eb387f733edbaac126ebf481a8cf5f53a73d96194ed08fc156bfcb9fe0a",
-      "size": 4452
-    },
-    "samp/events/bitstream_io.lua": {
-      "sha256": "e5e647726fdcae10e4bb27eb2471c4172d3a482fe21885e9803d661319914de8",
-      "size": 6730
-    },
-    "samp/events/core.lua": {
-      "sha256": "7377555dc4b2c1116d05e11cab7a38e38e68951daa287334c63c199bb91194ac",
-      "size": 3599
-    },
-    "samp/events/extra_types.lua": {
-      "sha256": "6c6ffc402212d1839528df718d9295d9718551b1c6cdb77bbfa56e8fe355e655",
-      "size": 1352
-    },
-    "samp/events/handlers.lua": {
-      "sha256": "b5d967856557d79991f29501f3bd137a6995f103b23dfaae21244e9b73dbc9c6",
-      "size": 16247
-    },
-    "samp/events/utils.lua": {
-      "sha256": "cfbc70998ecea39797431461298a59bf22ee932a63075e6d6a408fad5ce68bd2",
-      "size": 1430
-    },
-    "sha1/bit32_ops.lua": {
-      "sha256": "f29142285b0f2784deb9f48d235fe0a99981f29f2a5de4897a9067ac598ebbd8",
-      "size": 402
-    },
-    "sha1/bit_ops.lua": {
-      "sha256": "48a3dfa56b5c6a4089ba95cd44d46f7ac7f752135a6592f4d2bbf931e4e18157",
-      "size": 386
-    },
-    "sha1/common.lua": {
-      "sha256": "145fad9ee6eeb3f25914cb1322a3a44c9054169ebecfeccc5bc3635f8b8c2742",
-      "size": 340
-    },
-    "sha1/init.lua": {
-      "sha256": "3872e837ecaff6697eb3e9a119dad4c7f0076dde6fe3a0bb6ddc83cc131b40da",
-      "size": 5119
-    },
-    "sha1/lua53_ops.lua": {
-      "sha256": "2885f4cc68729653004cf7b4ba7cafee8a75b67d2628e50fc0be1bcd05e8d781",
-      "size": 449
-    },
-    "sha1/pure_lua_ops.lua": {
-      "sha256": "0ab92ffd43322d5fcf45763eb9fe66ab04684da7d534b9a74344e23b6617b34e",
-      "size": 3683
-    },
-    "socket/ftp.lua": {
-      "sha256": "d5635f6ce52f8f2fa0fac869cb096e4a2114b002a89bd9348dfd89dcbc388159",
-      "size": 8820
-    },
-    "socket/headers.lua": {
-      "sha256": "2c1ec9dd48f9c87a7277a0ea8cab61d0184d4a83cfa0a5f47462c6b11a02a7a0",
-      "size": 3459
-    },
-    "socket/http.lua": {
-      "sha256": "a76b1807aafcbdb6bce5b429de9dc52f4505d334a412817879836a552dd5feb0",
-      "size": 11249
-    },
-    "socket/mbox.lua": {
-      "sha256": "384f2494625531973962698b9f17b00f0735632d2156f812faace07f56068cac",
-      "size": 2653
-    },
-    "socket/smtp.lua": {
-      "sha256": "34c5ab098dead15d2d2b6c09cccbb3bd4460f6387b46ede030076a48da2b9701",
-      "size": 5902
-    },
-    "socket/tp.lua": {
-      "sha256": "83853fa9473ae043c071a1b03271bd57eb84fdbaf97a65f1c09944120ed327fb",
-      "size": 2782
-    },
-    "socket/url.lua": {
-      "sha256": "14a3555996ccbad6490e777d049ca76e0e8672a0bd4a53e72d54cda4207132e4",
-      "size": 6717
-    },
-    "ssl/https.lua": {
-      "sha256": "d2a3268ee474ca704d3d9a38ef24998228909899e5186d910d84b18b2f85d9f7",
-      "size": 2823
-    },
-    "webviews/WebViews.jar": {
-      "sha256": "b366f80695bb62a6f55b6b9cd2760b90366a2796f4249d25e94de6d759bcb5fa",
-      "size": 18778
-    },
-    "webviews/init.lua": {
-      "sha256": "c30bd10d674b718001e094236fe6141dba18a2d8af8902aee90071a3ecc4a38c",
-      "size": 7166
-    },
-    "android/arizona.lua": {
-      "sha256": "1419c651e2be2ccacfe53f8fa3c0db578b1481377ae5fea1136d2fc6bf6b8e22",
-      "size": 1427
-    },
-    "android/jni-raw.lua": {
-      "sha256": "f3b972aeba0fb68f4d54a4f79d399644c02723a23ff2146ad4bf4a0d0a08a8d7",
-      "size": 25135
-    },
-    "android/jnienv-util.lua": {
-      "sha256": "d0b6f471af0468a5b2682147aa4a8079444f02bba7811458ea821352bee0b826",
-      "size": 14759
-    },
-    "android/jnienv.lua": {
-      "sha256": "b512d3103917a9f0dee131ebd421bce4ac9438f852151117fd0debeb99f0fdcd",
-      "size": 64927
-    },
-    "android/screenshot.lua": {
-      "sha256": "9c30d1a0e1279a2503b1d9a816670ffe948c67349857d8b245aeb5c56c5fa977",
-      "size": 5420
-    },
-    "android/jar/arzapi.jar": {
-      "sha256": "e402db4dd6c79580ebcd4e4a1f4d1e44daed18985c6d2dc9a699d1ebee37dc09",
-      "size": 1762
-    },
-    "android/jar/mtg-screenshot.jar": {
-      "sha256": "feb15c652307ee72c3317fff02a65e83b504394aaf1b726013982a2652b4cff5",
-      "size": 8990
     },
     "SAMemory/init.lua": {
       "sha256": "64d3cee0600662fd46e395259a318b18435591e67536d45256d05e7a49b207e5",
@@ -403,6 +227,70 @@
       "sha256": "46c826da6d08a8509422d16d1746e58e273a24a6bc0477f33d87444d0e68abe6",
       "size": 798
     },
+    "android/arizona.lua": {
+      "sha256": "1419c651e2be2ccacfe53f8fa3c0db578b1481377ae5fea1136d2fc6bf6b8e22",
+      "size": 1427
+    },
+    "android/jni-raw.lua": {
+      "sha256": "f3b972aeba0fb68f4d54a4f79d399644c02723a23ff2146ad4bf4a0d0a08a8d7",
+      "size": 25135
+    },
+    "android/jnienv-util.lua": {
+      "sha256": "d0b6f471af0468a5b2682147aa4a8079444f02bba7811458ea821352bee0b826",
+      "size": 14759
+    },
+    "android/jnienv.lua": {
+      "sha256": "b512d3103917a9f0dee131ebd421bce4ac9438f852151117fd0debeb99f0fdcd",
+      "size": 64927
+    },
+    "android/screenshot.lua": {
+      "sha256": "9c30d1a0e1279a2503b1d9a816670ffe948c67349857d8b245aeb5c56c5fa977",
+      "size": 5420
+    },
+    "android/jar/arzapi.jar": {
+      "sha256": "e402db4dd6c79580ebcd4e4a1f4d1e44daed18985c6d2dc9a699d1ebee37dc09",
+      "size": 1762
+    },
+    "android/jar/mtg-screenshot.jar": {
+      "sha256": "feb15c652307ee72c3317fff02a65e83b504394aaf1b726013982a2652b4cff5",
+      "size": 8990
+    },
+    "cjson/util.lua": {
+      "sha256": "292ab54496c9605cb30adbfa16e811272c71e5f1efa950a725c6d49b30ee1e35",
+      "size": 6101
+    },
+    "copas/ftp.lua": {
+      "sha256": "910b5c69e92752ef546e2db158c675d263fcf932450182feb946f860ff405572",
+      "size": 1851
+    },
+    "copas/http.lua": {
+      "sha256": "e069e911f6a99e8382c2b706989b3d065a63dd29c84579418633636a57645a92",
+      "size": 11300
+    },
+    "copas/lock.lua": {
+      "sha256": "1df8d2dbb828c3fa7ff33844ffbbe3e7b70da3d69d325329df0f916592dfe8ba",
+      "size": 3101
+    },
+    "copas/queue.lua": {
+      "sha256": "c4612aea31cc67849397bb6dbc063192497aac2a8afd846df0e45bcffb3f589d",
+      "size": 2773
+    },
+    "copas/semaphore.lua": {
+      "sha256": "dba694172499238f1a777ca5cbb119deb111a64e78d0a7ed8d2f6092e18b16f0",
+      "size": 3296
+    },
+    "copas/smtp.lua": {
+      "sha256": "95b330dfc163f892541563727a962c398dbce3ddffc3d4d07e8a945252175086",
+      "size": 615
+    },
+    "copas/timer.lua": {
+      "sha256": "5dd4b6e57f976b16945a8844155919b0e29ff1b48bb0cb2e5f17aaeac451140e",
+      "size": 2339
+    },
+    "game/weapons.lua": {
+      "sha256": "d48d01d3d141271377d69738468aa5454477bc11c9ded274a9e30a6d1dfe7962",
+      "size": 4890
+    },
     "jit/bc.lua": {
       "sha256": "7eb00b5392d56ab37db5379f921ca2b321a936de49b14d8f25c8b13cd25211be",
       "size": 3540
@@ -475,9 +363,81 @@
       "sha256": "24b898d264259a0ce414b89015fee15ad272308e587e7820f8ca65c2e61f2f55",
       "size": 310
     },
-    "game/weapons.lua": {
-      "sha256": "d48d01d3d141271377d69738468aa5454477bc11c9ded274a9e30a6d1dfe7962",
-      "size": 4890
+    "mimgui/cimgui.lua": {
+      "sha256": "09eb677563c72cace6ab56bab4df287120963d2ec4c9db1899bdfe1118c4b46f",
+      "size": 483321
+    },
+    "mimgui/compat_imgui.lua": {
+      "sha256": "e493b4d95ef57e9c64fbc1e3f9bf5662dddd153dea24a0aa5692249d17310e56",
+      "size": 2017
+    },
+    "mimgui/enums.lua": {
+      "sha256": "2b8178301bf54d660e80967c9c859f8e5e6f302ab51a47a783f3d6728a19b2e4",
+      "size": 33424
+    },
+    "mimgui/init.lua": {
+      "sha256": "69ea267800d29a4ddae949a630042d96a752015fe734f7acf478d4550449f124",
+      "size": 116418
+    },
+    "mimgui/trebucbd.ttf": {
+      "sha256": "dfcc306777a594d2815368547dd897e2ac82aff8073e55d9e682569939e49b81",
+      "size": 244124
+    },
+    "samp/events.lua": {
+      "sha256": "52d602d59d4da63f2e24f876cfa88af2ba409ecf284aead4b59f70f86793afe8",
+      "size": 25793
+    },
+    "samp/raknet.lua": {
+      "sha256": "4eb4db11bb7050f2e6bc83e8553e27e17b5a46959bfdfa580f9a80ef41f4ed58",
+      "size": 11714
+    },
+    "samp/synchronization.lua": {
+      "sha256": "b6cf3eb387f733edbaac126ebf481a8cf5f53a73d96194ed08fc156bfcb9fe0a",
+      "size": 4452
+    },
+    "samp/events/bitstream_io.lua": {
+      "sha256": "e5e647726fdcae10e4bb27eb2471c4172d3a482fe21885e9803d661319914de8",
+      "size": 6730
+    },
+    "samp/events/core.lua": {
+      "sha256": "7377555dc4b2c1116d05e11cab7a38e38e68951daa287334c63c199bb91194ac",
+      "size": 3599
+    },
+    "samp/events/extra_types.lua": {
+      "sha256": "6c6ffc402212d1839528df718d9295d9718551b1c6cdb77bbfa56e8fe355e655",
+      "size": 1352
+    },
+    "samp/events/handlers.lua": {
+      "sha256": "b5d967856557d79991f29501f3bd137a6995f103b23dfaae21244e9b73dbc9c6",
+      "size": 16247
+    },
+    "samp/events/utils.lua": {
+      "sha256": "cfbc70998ecea39797431461298a59bf22ee932a63075e6d6a408fad5ce68bd2",
+      "size": 1430
+    },
+    "sha1/bit32_ops.lua": {
+      "sha256": "f29142285b0f2784deb9f48d235fe0a99981f29f2a5de4897a9067ac598ebbd8",
+      "size": 402
+    },
+    "sha1/bit_ops.lua": {
+      "sha256": "48a3dfa56b5c6a4089ba95cd44d46f7ac7f752135a6592f4d2bbf931e4e18157",
+      "size": 386
+    },
+    "sha1/common.lua": {
+      "sha256": "145fad9ee6eeb3f25914cb1322a3a44c9054169ebecfeccc5bc3635f8b8c2742",
+      "size": 340
+    },
+    "sha1/init.lua": {
+      "sha256": "3872e837ecaff6697eb3e9a119dad4c7f0076dde6fe3a0bb6ddc83cc131b40da",
+      "size": 5119
+    },
+    "sha1/lua53_ops.lua": {
+      "sha256": "2885f4cc68729653004cf7b4ba7cafee8a75b67d2628e50fc0be1bcd05e8d781",
+      "size": 449
+    },
+    "sha1/pure_lua_ops.lua": {
+      "sha256": "0ab92ffd43322d5fcf45763eb9fe66ab04684da7d534b9a74344e23b6617b34e",
+      "size": 3683
     },
     "snet/bstream.lua": {
       "sha256": "d63582967f30981628e777677e895fa79d43314dab43c8bc4ef480dedb419e42",
@@ -498,6 +458,46 @@
     "snet/utilities/bcoder.lua": {
       "sha256": "b146744fb775d042622053702aa2ae1cebd9a053b2c752803dc538693b53898b",
       "size": 899
+    },
+    "socket/ftp.lua": {
+      "sha256": "d5635f6ce52f8f2fa0fac869cb096e4a2114b002a89bd9348dfd89dcbc388159",
+      "size": 8820
+    },
+    "socket/headers.lua": {
+      "sha256": "2c1ec9dd48f9c87a7277a0ea8cab61d0184d4a83cfa0a5f47462c6b11a02a7a0",
+      "size": 3459
+    },
+    "socket/http.lua": {
+      "sha256": "a76b1807aafcbdb6bce5b429de9dc52f4505d334a412817879836a552dd5feb0",
+      "size": 11249
+    },
+    "socket/mbox.lua": {
+      "sha256": "384f2494625531973962698b9f17b00f0735632d2156f812faace07f56068cac",
+      "size": 2653
+    },
+    "socket/smtp.lua": {
+      "sha256": "34c5ab098dead15d2d2b6c09cccbb3bd4460f6387b46ede030076a48da2b9701",
+      "size": 5902
+    },
+    "socket/tp.lua": {
+      "sha256": "83853fa9473ae043c071a1b03271bd57eb84fdbaf97a65f1c09944120ed327fb",
+      "size": 2782
+    },
+    "socket/url.lua": {
+      "sha256": "14a3555996ccbad6490e777d049ca76e0e8672a0bd4a53e72d54cda4207132e4",
+      "size": 6717
+    },
+    "ssl/https.lua": {
+      "sha256": "d2a3268ee474ca704d3d9a38ef24998228909899e5186d910d84b18b2f85d9f7",
+      "size": 2823
+    },
+    "webviews/WebViews.jar": {
+      "sha256": "b366f80695bb62a6f55b6b9cd2760b90366a2796f4249d25e94de6d759bcb5fa",
+      "size": 18778
+    },
+    "webviews/init.lua": {
+      "sha256": "c30bd10d674b718001e094236fe6141dba18a2d8af8902aee90071a3ecc4a38c",
+      "size": 7166
     }
   }
 }

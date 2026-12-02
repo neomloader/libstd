@@ -1225,7 +1225,32 @@ imgui.OnFrame(
                             progress = pos/total_size*100
                             notifyUpdate()
                           elseif type == "finished" then
-                            if json.zip then
+                            local isActuallyZip = json.zip
+                            local handledAsLua = false
+                            if isActuallyZip then
+                              local f = io.open(jsonModPath..json.name, "rb")
+                              if f then
+                                local hdr = f:read(2)
+                                f:close()
+                                if hdr ~= "PK" and json.url and json.url:lower():match("%.lua") then
+                                  isActuallyZip = false
+                                  handledAsLua = true
+                                  local luaName = json.name:gsub("%.zip$", ".lua")
+                                  if luaName ~= json.name then
+                                    os.remove(jsonModPath..luaName)
+                                    os.rename(jsonModPath..json.name, jsonModPath..luaName)
+                                  end
+                                  progress = 100
+                                  stage = "completed"
+                                  notifyUpdate()
+                                  safeNotifyJS(data.browserid, "window.app.setModInstalled(\""..json.name.."\", true)", false)
+                                  if json.type == "mod" then
+                                    script.load(jsonModPath..luaName)
+                                  end
+                                end
+                              end
+                            end
+                            if isActuallyZip then
                               progress = 0
                               stage = "unpacking"
                               filename = ""
@@ -1262,7 +1287,7 @@ imgui.OnFrame(
                                   end
                                   return true
                               end)
-                            else
+                            elseif not handledAsLua then
                               progress = 100
                               stage = "completed"
                               notifyUpdate()
@@ -1992,7 +2017,14 @@ function unpack_archive(path_to_archive, output_path, progress_callback)
     local jOutPath = env.NewStringUTF(output_path)
     local baseDir = envu.CallConstructor(FileCls, "(Ljava/lang/String;)V", jOutPath)
 
-    local zip = envu.CallConstructor(ZipFileCls,"(Ljava/lang/String;)V",jArchivePath)
+    local okZip, zip = pcall(function()
+      return envu.CallConstructor(ZipFileCls,"(Ljava/lang/String;)V",jArchivePath)
+    end)
+    if not okZip or not zip then
+      print("[scriptmgr_dbg] unpack_archive failed src=" .. tostring(path_to_archive) .. " err=" .. tostring(zip))
+      progress_callback("error", 0, 0, "Invalid zip archive")
+      return nil
+    end
     local entries = envu.CallObjectMethod(zip, "entries", "()Ljava/util/Enumeration;")
     local total = envu.CallIntMethod(zip, "size", "()I")
     local processed = 0
