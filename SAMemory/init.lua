@@ -46,7 +46,7 @@ if camMgr and camMgr ~= 0 then
             if key == 'pRwCamera' then
                 if MONET_GTASA_BASE and MONET_GTASA_BASE ~= 0 then
                     local ok, rwCamPtr = pcall(function()
-                        return ffi.cast('uintptr_t*', MONET_GTASA_BASE + 0x27C8140)[0]
+                        return ffi.cast('uintptr_t*', MONET_GTASA_BASE + 0x2A5FBC8)[0]
                     end)
                     if ok and rwCamPtr and rwCamPtr ~= 0 then
                         pcall(ffi.cdef, [[
